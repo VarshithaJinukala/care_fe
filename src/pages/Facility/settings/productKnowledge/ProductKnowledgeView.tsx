@@ -144,7 +144,7 @@ export default function ProductKnowledgeView({ facilityId, slug }: Props) {
           {t("back")}
         </BackButton>
 
-        <div className="flex items-center justify-between">
+        <div className="flex flex-wrap items-start justify-between gap-2">
           <div>
             <div className="flex items-center gap-3">
               <h1 className="text-2xl font-bold">{product.name}</h1>
